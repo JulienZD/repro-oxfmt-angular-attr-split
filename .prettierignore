@@ -1,0 +1,2 @@
+# Keeps a bare `oxfmt` or `prettier --write .` from reformatting the examples. repro.sh passes --ignore-path /dev/null.
+*

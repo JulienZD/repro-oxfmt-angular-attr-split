@@ -1,0 +1,11 @@
+{
+  "name": "oxfmt-angular-attr-split",
+  "private": true,
+  "devDependencies": {
+    "oxfmt": "0.81.0",
+    "prettier": "3.10.1"
+  },
+  "scripts": {
+    "repro": "sh repro.sh"
+  }
+}
